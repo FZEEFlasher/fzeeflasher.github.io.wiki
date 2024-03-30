@@ -1,4 +1,4 @@
-# Welcome to FZEE Flasher! The UNOFFICIAL Flipper Zero ESP32 Dev board web flasher.
+**Welcome to FZEE Flasher! The UNOFFICIAL Flipper Zero ESP32 Dev board web flasher.**
 
 **This website is designed to assist you in updating the firmware of your ESP32 Dev Boards for the Flipper Zero. To utilize this web tool, follow these steps:**
 
