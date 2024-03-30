@@ -1,4 +1,6 @@
-# Welcome to FZEE Flasher!
+# Welcome to FZEE Flasher Wiki
+
+# Help
 
 **This website is designed to assist you in updating the firmware of your ESP32 Dev Boards for the Flipper Zero. To utilize this web tool, follow these steps:**
 
