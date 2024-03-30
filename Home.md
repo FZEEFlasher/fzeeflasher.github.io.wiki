@@ -24,7 +24,7 @@
 firmware tool or the flashing of firmware onto your device.
 
 # FAQ
-Q: Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?
+Q: Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?<br>
 A: No, this site was built for the community by the community.
 
 Q: Why can I not connect my ESP32 and get the error "browser not supported?
