@@ -1,5 +1,4 @@
-Welcome to FZEE Flasher Wiki
-We hope you find this project and documentation helpful.
+**Welcome to FZEE Flasher Wiki We hope you find this project and documentation helpful.**
 
 # Help
 
