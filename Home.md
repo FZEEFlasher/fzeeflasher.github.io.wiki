@@ -10,4 +10,4 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 
 # YouTube
 
-<iframe width="1280" height="720" src="https://www.youtube.com/embed/12M_oHmxcCQ" title="Flipper Zero : Updated and BEST Starter Guide!! Nov 2023!!!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[ts](https://youtu.be/12M_oHmxcCQ?t=781)
