@@ -8,3 +8,6 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 
 </div>
 
+# YouTube
+
+https://youtu.be/12M_oHmxcCQ?t=781
