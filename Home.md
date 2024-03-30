@@ -39,5 +39,5 @@ A: We are planning to open the site up to the community for further development 
 
 # Support for Firmwares Links:
 
-[ FlipperZero Blackmagic Support](https://docs.flipper.net/development/hardware/wifi-developer-board/get-started)
-[ESP32 Marauder Support](https://github.com/justcallmekoko/ESP32Marauder/wiki)
+* [ FlipperZero Blackmagic Support](https://docs.flipper.net/development/hardware/wifi-developer-board/get-started)
+* [ESP32 Marauder Support](https://github.com/justcallmekoko/ESP32Marauder/wiki)
