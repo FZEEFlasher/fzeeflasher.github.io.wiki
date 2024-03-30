@@ -23,7 +23,7 @@
 * FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this 
 firmware tool or the flashing of firmware onto your device.
 
-## FAQ
+# FAQ
 Q: Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?
 A: No, this site was built for the community by the community.
 
