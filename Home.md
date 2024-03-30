@@ -2,11 +2,9 @@
 
 ![fzeeflasher_banner](https://github.com/FZEEFlasher/fzeeflasher.github.io/assets/44716085/eaeba799-a4de-4ac0-adf5-928b950840ea)
 
-</div>
-
 **Welcome to FZEE Flasher Wiki**
 
 This site is designed to assist you in updating the firmware of your ESP32 Dev Boards for the Flipper Zero.
 
-
+</div>
 
