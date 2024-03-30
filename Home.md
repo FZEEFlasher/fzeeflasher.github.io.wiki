@@ -23,7 +23,7 @@
 * FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this 
 firmware tool or the flashing of firmware onto your device.
 
-## FZEE Flasher FAQ
+## FAQ
 Q: Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?
 A: No, this site was built for the community by the community.
 
@@ -39,7 +39,7 @@ A: At this time FZEE Flasher supports boards that are compatable with Flipper Bl
 Q: How can I help FZEE Flasher?
 A: We are planning to open the site up to the community for further development in the near future.
 
-# Support for Firmwares Links:
+# Support for Firmwares Links
 
 * [ FlipperZero Blackmagic Support](https://docs.flipper.net/development/hardware/wifi-developer-board/get-started)
 * [ESP32 Marauder Support](https://github.com/justcallmekoko/ESP32Marauder/wiki)
