@@ -18,7 +18,7 @@
 
 
 * If you are getting a connection or sync error try to reboot or power cycle the dev board and refresh the web-page.
-** FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this 
+* FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this 
 firmware tool or the flashing of firmware onto your device.
 
 ## FZEE Flasher FAQ:
