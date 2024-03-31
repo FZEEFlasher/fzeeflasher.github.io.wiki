@@ -52,17 +52,9 @@ Some boards will automatically put themselves in bootloder mode if connected wit
 
 ![uart bridge](https://github.com/FZEEFlasher/fzeeflasher.github.io/assets/44716085/2f626cdf-26ab-47b8-8600-51c019b2dce4)
 
-5. Once in the bridge software set COM to 0 and set BAUD to host or 921600.
+5. Once in the bridge software set COM to 0 and set baudrate to host or 921600.
 
 ![bridge ss](https://github.com/FZEEFlasher/fzeeflasher.github.io/assets/44716085/1607cf5f-a302-4d10-9c52-e883544b11bc)
-
-6. put  your Board to Bootloader mode:
-
-* Press and hold the BOOT button.
-* Press the RESET button while holding the BOOT button.
-* Release the RESET and BOOT buttons.
-
-
 
 7. Click on the "Connect" button on the web page. A dialog box will appear, prompting you to connect the paired COM device. Click "Connect."
 * If you get an error that you can not connect try refreshing the web page or resetting the board.
