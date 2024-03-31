@@ -15,7 +15,8 @@ _firmware tool or the flashing of firmware onto your device._
 2. Switch your Board to Bootloader mode:
 * Press and hold the BOOT button.
 * Press the RESET button while holding the BOOT button.
-* Release the BOOT button.
+* Release the RESET and BOOT buttons.
+
 <br>
 
 3. Click on the "Connect" button on the web page. A dialog box will appear, prompting you to connect the paired COM device. Click "Connect."
