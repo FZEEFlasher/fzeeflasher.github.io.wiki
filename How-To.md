@@ -2,13 +2,14 @@
 
 **This website is designed to assist you in updating the firmware of your ESP32 Dev Boards for the Flipper Zero. To utilize this web tool, follow these steps:**
 
+* You might need to install the driver from [Silicon Labs](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads) in order for the ESP32 to be recognized.
 * If you are getting a connection or sync error try to reboot or power cycle the dev board and refresh the web-page.
 * FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this 
 firmware tool or the flashing of firmware onto your device.
 
 ## Bootloder Method
 
-1. You might need to install the driver from Silicon Labs in order for the ESP32 to be recognized.
+1. 
 
 2. Check if your ESP32 Dev Board needs to be in bootloader mode. This is done by holding the boot button and plugging in the USB at the same time. (some boards may not require this step.)
 
