@@ -10,16 +10,17 @@ _firmware tool or the flashing of firmware onto your device._
 
 ## Bootloder Method
 
-1. Connecting the Developer Board to your computer
+1. Connect the board to your computer (USB not connected to the flipper GPIO.)
 
-2. Switch your Developer Board to Bootloader mode:
+2. Switch your Board to Bootloader mode:
 * Press and hold the BOOT button.
 * Press the RESET button while holding the BOOT button.
 * Release the BOOT button.
 
 3. Click on the "Connect" button on the web page. A dialog box will appear, prompting you to connect the paired COM device. Click "Connect."
+* If you get an error that you can not connect try refreshing the web page or resetting the board.
 
-4. In the "Select Model" menu that appears, use the drop-down menus to choose your board, version, and firmware.
+4. In the "Select Model" menu that appears at the top, use the drop-down menus to choose your board, version, and firmware.
 
 5. Click on "Program." We've included an erase function in case you encounter issues with your ESP32.
 
