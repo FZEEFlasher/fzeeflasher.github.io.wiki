@@ -32,7 +32,7 @@ _firmware tool or the flashing of firmware onto your device._
 
 ## Serial UART Method
 
-Some ESP32 Dev Boards require the use of the Flippers GPIO/UART Bridge software (koko wifi dev board pro or Rabbit Minion) in order to flash the Dev Board. [GPIO menu flipper docs](https://docs.flipper.net/development/hardware/wifi-developer-board/update)
+**Some ESP32 Dev Boards require the use of the Flippers GPIO/UART Bridge software (koko wifi dev board pro or Rabbit Minion) in order to flash the Dev Board.**
 
 1. Connect the board to your Flipper GPIO.
 
