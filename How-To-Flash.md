@@ -8,6 +8,10 @@
 _FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this_
 _firmware tool or the flashing of firmware onto your device._
 
+## Automatic Method
+
+Some boards will automatically put themselves in bootloder mode if connected with fzeeflahser you can skip to step 3.
+
 ## Bootloder Method
 
 1. Connect the board to your computer (USB not connected to the flipper GPIO.)
