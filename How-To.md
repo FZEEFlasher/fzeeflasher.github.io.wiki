@@ -1,6 +1,12 @@
-# How To
+# Firmware updating
 
 **This website is designed to assist you in updating the firmware of your ESP32 Dev Boards for the Flipper Zero. To utilize this web tool, follow these steps:**
+
+* If you are getting a connection or sync error try to reboot or power cycle the dev board and refresh the web-page.
+* FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this 
+firmware tool or the flashing of firmware onto your device.
+
+## Bootloder Method
 
 1. You might need to install the driver from Silicon Labs in order for the ESP32 to be recognized.
 
@@ -15,12 +21,5 @@
 6. Click on "Program." We've included an erase function in case you encounter issues with your ESP32.
 
 7. Once the flashing process is complete, your ESP32 board will be ready to use with its new firmware.
-
-
-* If you are getting a connection or sync error try to reboot or power cycle the dev board and refresh the web-page.
-* FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this 
-firmware tool or the flashing of firmware onto your device.
-
-## Bootloder Method
 
 ## Serial UART Method
