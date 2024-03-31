@@ -13,10 +13,9 @@ _firmware tool or the flashing of firmware onto your device._
 1. Connecting the Developer Board to your computer
 
 2. Switch your Developer Board to Bootloader mode:
-1. Press and hold the BOOT button.
-2. Press the RESET button while holding the BOOT button.
-3. Release the BOOT button.
-
+* Press and hold the BOOT button.
+* Press the RESET button while holding the BOOT button.
+* Release the BOOT button.
 
 2. Some ESP32 Dev Boards require the use of the Flippers GPIO/UART Bridge software (koko wifi dev board pro or Rabbit Minion) in order to flash the Dev Board. [GPIO menu flipper docs](https://docs.flipper.net/development/hardware/wifi-developer-board/update)
 
