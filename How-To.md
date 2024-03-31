@@ -4,8 +4,8 @@
 
 * You might need to install the driver from [Silicon Labs](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads) in order for the ESP32 to be recognized.
 * If you are getting a connection or sync error try to reboot or power cycle the dev board and refresh the web-page.
-* FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this 
-firmware tool or the flashing of firmware onto your device.
+_* FzeeFlasher and its affiliated entities disclaim any liability for damages, misuse, or unintended consequences resulting from the use of this _
+_firmware tool or the flashing of firmware onto your device._
 
 ## Bootloder Method
 
