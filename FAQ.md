@@ -1,3 +1,5 @@
+![fzeeflasher_banner](https://github.com/FZEEFlasher/fzeeflasher.github.io/assets/44716085/eaeba799-a4de-4ac0-adf5-928b950840ea)
+
 # FAQ
 Q: Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?<br>
 A: No, this site was built for the community by the community.
