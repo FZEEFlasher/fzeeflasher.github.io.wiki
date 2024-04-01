@@ -2,11 +2,11 @@
 
 # FAQ
 
-_Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?_
+_Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?_<br>
 No, this site was built for the community by the community.
 
-_Why can I not connect my ESP32 and get the error "browser not supported?_
-A: Some browsers have disabled serial support for security reasons and will not allow a connection to the ESP32 board. You will need to enable it in the browser or use a browser that supports it.
+_Why can I not connect my ESP32 and get the error "browser not supported?_<br>
+Some browsers have disabled serial support for security reasons and will not allow a connection to the ESP32 board. You will need to enable it in the browser or use a browser that supports it.
 
 Q: Where is Evil Portal?<br>
 A: Evil Portal is now apart of ESP32Marauder and is no longer needed.
