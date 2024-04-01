@@ -8,7 +8,7 @@ No, this site was built for the community by the community.
 **_Why can I not connect my ESP32 and get the error "browser not supported?_**<br>
 Some browsers have disabled serial support for security reasons and will not allow a connection to the ESP32 board. You will need to enable it in the browser or use a browser that supports it.
 
-**_Where is Evil Portal?**_<br>
+**_Where is Evil Portal?_**<br>
 Evil Portal is now apart of ESP32Marauder and is no longer needed.
 
 **_Will you support X firmware and when?_**<br>
