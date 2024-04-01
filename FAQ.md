@@ -2,9 +2,8 @@
 
 # FAQ
 
-Q: Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?<br>
+Is FZEE Flasher affiliated with Flipper Devices or any other custom hardware sites?
 ***
-
 A: No, this site was built for the community by the community.
 
 Q: Why can I not connect my ESP32 and get the error "browser not supported?<br>
