@@ -7,12 +7,19 @@ This attack is intended to target only specific stations connected to a targeted
 The following describes the order of operations necessary to properly execute this attack.
 
 Build list of target access points
+
 Display list of available access points 
+
 Select a target access points from the list. Multiple access points may be specified 
+
 Verify access points 0 and 1 have been selected with list
+
 Build list of target stations 
+
 Display list of available stations 
+
 Select target stations from the list. Multiple stations may be specified 
+
 Execute deauthentication flood against the targeted access points 
 <br>
 
