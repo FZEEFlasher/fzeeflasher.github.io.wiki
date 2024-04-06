@@ -7,20 +7,13 @@ This attack is intended to target only specific stations connected to a targeted
 The following describes the order of operations necessary to properly execute this attack.
 
 1. Build list of target access points
-
-2. Display list of available access points 
-
-3. Select a target access points from the list. Multiple access points may be specified 
-
+2. Display list of available access points
+3. Select a target access points from the list. Multiple access points may be specified
 4. Verify access points 0 and 1 have been selected with list
-
-5. Build list of target stations 
-
-6. Display list of available stations 
-
+5. Build list of target stations
+6. Display list of available stations
 7. Select target stations from the list. Multiple stations may be specified 
-
-8. Execute deauthentication flood against the targeted access points 
+8. Execute deauthentication flood against the targeted access points
 <br>
 
 # Evil Portal Workflow.
