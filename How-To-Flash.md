@@ -69,6 +69,6 @@ Some boards will automatically put themselves in bootloder mode if connected wit
 
 10. Once the flashing process is complete, your ESP32 board will be ready to use with its new firmware.
 
-## (link to) Using the Flipper Zero UART bridge and FZEEFLasher.com to install the latest version of Marauder FW
+### (link to) Using the Flipper Zero UART bridge and FZEEFLasher.com to install the latest version of Marauder FW
 https://github.com/nerdyjedi/tutorials/blob/main/F0-UART.md
 
