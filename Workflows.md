@@ -1,4 +1,4 @@
-# Evil Portal workflow.
+# Evil Portal Workflow.
 
 1. open ESP32 WiFi Marauder app
 2. go to SSID and chage it to <add name>
