@@ -18,7 +18,7 @@ The following describes the order of operations necessary to properly execute th
 
 # Evil Portal Workflow.
 
-The following describes the process for configuring and executing Marauder Evil Portal with Flipper Zero. 
+_**The following describes the process for configuring and executing Marauder Evil Portal with Flipper Zero.**_ 
 
 1. Open ESP32 WiFi Marauder app
 2. Go to SSID and chagne it to <add name>
