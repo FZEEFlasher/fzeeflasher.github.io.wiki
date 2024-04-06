@@ -6,21 +6,21 @@
 This attack is intended to target only specific stations connected to a targeted access point rather than sending deauth frames to broadcast. Multiple stations and access points can be specified for a single attack. While it is possible to select many stations even when they are associated with different access points, only selected stations associated with selected access points will be targeted. If a station is selected but its associated access point is not, it will not be attacked.
 The following describes the order of operations necessary to properly execute this attack.
 
-Build list of target access points
+1. Build list of target access points
 
-Display list of available access points 
+2. Display list of available access points 
 
-Select a target access points from the list. Multiple access points may be specified 
+3. Select a target access points from the list. Multiple access points may be specified 
 
-Verify access points 0 and 1 have been selected with list
+4. Verify access points 0 and 1 have been selected with list
 
-Build list of target stations 
+5. Build list of target stations 
 
-Display list of available stations 
+6. Display list of available stations 
 
-Select target stations from the list. Multiple stations may be specified 
+7. Select target stations from the list. Multiple stations may be specified 
 
-Execute deauthentication flood against the targeted access points 
+8. Execute deauthentication flood against the targeted access points 
 <br>
 
 # Evil Portal Workflow.
