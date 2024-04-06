@@ -1,6 +1,20 @@
-# Save PMKID/PCAPS Workflow
+# Save PMKID/PCAPS Workflow (Targeted Deauthentication Attack)
 
-(coming soon)
+(Work In Progress)
+<br>
+
+This attack is intended to target only specific stations connected to a targeted access point rather than sending deauth frames to broadcast. Multiple stations and access points can be specified for a single attack. While it is possible to select many stations even when they are associated with different access points, only selected stations associated with selected access points will be targeted. If a station is selected but its associated access point is not, it will not be attacked.
+The following describes the order of operations necessary to properly execute this attack.
+
+Build list of target access points
+Display list of available access points 
+Select a target access points from the list. Multiple access points may be specified 
+Verify access points 0 and 1 have been selected with list
+Build list of target stations 
+Display list of available stations 
+Select target stations from the list. Multiple stations may be specified 
+Execute deauthentication flood against the targeted access points 
+<br>
 
 # Evil Portal Workflow.
 
