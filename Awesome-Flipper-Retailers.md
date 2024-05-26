@@ -1,4 +1,4 @@
-### Auesome Flipper Retailers 🌀✨
+### Awesome Flipper Retailers
 
 1. [Flipper Devices](https://shop.flipperzero.one/) - Where flipping dreams come true!
 2. [AWOK Dynamics](https://www.awokdynamics.com/s/shop) - Flipping fantastic gadgets for every tech enthusiast!
