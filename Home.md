@@ -15,7 +15,7 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 # Support the Developers
 
 1. [Just call me KoKo](https://github.com/justcallmekoko) - Where coding dreams become reality! 🌟
-2. [0xchocklet](https://github.com/0xchocolate) - Sweetening the world of coding, one byte at a time! 🍫
+2. [0xchocolate](https://github.com/0xchocolate) - Sweetening the world of coding, one byte at a time! 🍫
 
 # Flip-tastic Flipper Retailers
 
