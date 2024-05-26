@@ -16,13 +16,13 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 
 # Support the Developers
 
-1. [Just call me KoKo](https://github.com/justcallmekoko) - Where coding dreams become reality! 🌟
-2. [0xchocolate](https://github.com/0xchocolate) - Sweetening the world of coding, one byte at a time! 🍫
+[Just call me KoKo](https://github.com/justcallmekoko) - Where coding dreams become reality! 🌟
+[0xchocolate](https://github.com/0xchocolate) - Sweetening the world of coding, one byte at a time! 🍫
 
 # Flip-tastic Flipper Retailers
 
-1. [Flipper Devices](https://shop.flipperzero.one/) - Where flipping dreams come true!
-2. [AWOK Dynamics](https://www.awokdynamics.com/s/shop) - Flipping fantastic gadgets for every tech enthusiast!
-3. [Cyber Bros](https://www.tindie.com/stores/cyberbros/) - Dive into the cyber world with our flipping cool devices!
-4. [Rabbit Labs](https://www.rabbit-labs.com/) - Hopping with excitement to bring you the latest in flipper technology!
-5. [Flipper Hub](https://www.flipper-hub.de/) - Your shop for all things flipperlicious!
+[Flipper Devices](https://shop.flipperzero.one/) - Where flipping dreams come true!
+[AWOK Dynamics](https://www.awokdynamics.com/s/shop) - Flipping fantastic gadgets for every tech enthusiast!
+[Cyber Bros](https://www.tindie.com/stores/cyberbros/) - Dive into the cyber world with our flipping cool devices!
+[Rabbit Labs](https://www.rabbit-labs.com/) - Hopping with excitement to bring you the latest in flipper technology!
+[Flipper Hub](https://www.flipper-hub.de/) - Your shop for all things flipperlicious!
