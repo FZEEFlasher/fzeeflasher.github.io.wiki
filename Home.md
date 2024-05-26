@@ -17,12 +17,17 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 # Support the Developers
 
 [Just call me KoKo](https://github.com/justcallmekoko) - Where coding dreams become reality! 🌟
+
 [0xchocolate](https://github.com/0xchocolate) - Sweetening the world of coding, one byte at a time! 🍫
 
 # Flip-tastic Flipper Retailers
 
 [Flipper Devices](https://shop.flipperzero.one/) - Where flipping dreams come true!
+
 [AWOK Dynamics](https://www.awokdynamics.com/s/shop) - Flipping fantastic gadgets for every tech enthusiast!
+
 [Cyber Bros](https://www.tindie.com/stores/cyberbros/) - Dive into the cyber world with our flipping cool devices!
+
 [Rabbit Labs](https://www.rabbit-labs.com/) - Hopping with excitement to bring you the latest in flipper technology!
+
 [Flipper Hub](https://www.flipper-hub.de/) - Your shop for all things flipperlicious!
