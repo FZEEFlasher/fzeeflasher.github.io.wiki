@@ -10,9 +10,9 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 
 # YouTube
 
-⚡ - [Talking Sasquach](https://www.youtube.com/@TalkingSasquach)
+⚡ - [Talking Sasquach](https://www.youtube.com/@TalkingSasquach) - YouTube Channel Link
 
-⚡ - [The Ultimate 2024 Starter Guide](https://www.youtube.com/watch?v=mb2088rmFuU)
+⚡ - [The Ultimate 2024 Starter Guide](https://www.youtube.com/watch?v=mb2088rmFuU) - YouTube Video Link
 
 # Expert flashing mode
 
