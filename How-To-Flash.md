@@ -6,7 +6,7 @@
 
 * You might need to install the driver from [Silicon Labs](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads) in order for the ESP32 to be recognized.
 * If you are getting a connection or sync error try to reboot or power cycle the dev board and refresh the web-page.
-* You have to install the Flipper Zero WiFi Marauder companion in order to use this firmware. (https://lab.flipper.net/apps/esp32_wifi_marauder)
+* You have to install the Flipper Zero WiFi Marauder companion app in order to use this firmware. (https://lab.flipper.net/apps/esp32_wifi_marauder)
 
 _**Some custom flipper firmware like Xtreme, RogueMaster, Momentum are custom and may require for you to use there tools, flasher, and software in order to work.**_
 
