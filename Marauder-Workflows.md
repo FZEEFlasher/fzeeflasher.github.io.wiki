@@ -22,7 +22,7 @@ _**The following describes the order of operations necessary to properly execute
 _**The following describes the process for configuring and executing Marauder Evil Portal with Flipper Zero.**_ 
 
 1. Open ESP32 WiFi Marauder app
-2. Go to SSID and chagne it to <add name>
+2. Go to SSID and change it to <add name>
 3. Add the name you wish after the "ssid -a -n" then save
 4. Go back to main menu and got to load evil portal HTML file
 5. Browse to your saved html files and select the html you want to use.
@@ -32,4 +32,4 @@ _**The following describes the process for configuring and executing Marauder Ev
 
 * At this point you should find the SSID that you set in step 3 on wireless networks and attaching to it should open the portal you set in step 5
 * In order to change the name of the SSID you will need to remove it SSID <remove> you may need to do this a few times as its stacks them sometimes
-* Make sure you are on the latest marauder firmware (13.9) and companion app (7.1 or better) if you are on a custom firmware check what they support.
+* Make sure you are on the latest marauder firmware and companion app if you are on a custom firmware check what they support.
