@@ -16,7 +16,7 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 
 # Expert flashing mode powered by Adafruit ESPTool
 
-[Adafruit ESPTool]https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
+[Adafruit ESPTool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/)
 
 # Support the Developers
 
