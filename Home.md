@@ -15,11 +15,11 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 ⚡ - [The Ultimate 2024 Starter Guide](https://www.youtube.com/watch?v=mb2088rmFuU)
 
 # Expert flashing mode 
-
+**powered by Adafruit**
 ⚡ - [Adafruit ESPTool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/)
 
 # Support the Developers
-powered by Adafruit
+
 ⚡ - [Just call me KoKo](https://github.com/justcallmekoko) - Where coding dreams become reality!
 
 ⚡ - [0xchocolate](https://github.com/0xchocolate) - Sweetening the world of coding, one byte at a time!
