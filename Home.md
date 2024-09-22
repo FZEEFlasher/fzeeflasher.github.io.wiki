@@ -14,6 +14,8 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 
 ⚡ - [The Ultimate 2024 Starter Guide](https://www.youtube.com/watch?v=mb2088rmFuU) - YouTube Video Link
 
+⚡ - [(xepexted) Marauder and Evil portal tutorial flipper zero](https://www.youtube.com/watch?app=desktop&v=OHntktBZRi0) - YouTube Video Link
+
 # Expert flashing mode
 
 ⚡ - [Adafruit ESPTool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/) - (Powered by Adafruit)
