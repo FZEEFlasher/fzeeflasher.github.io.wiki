@@ -73,3 +73,13 @@ Some boards will automatically put themselves in bootloder mode if connected wit
 ### (link to) Using the Flipper Zero UART bridge and FZEEFLasher.com to install the latest version of Marauder FW
 https://github.com/nerdyjedi/tutorials/blob/main/F0-UART.md
 
+# Cheap Yellow Display (CYD 2432S028) Firmware updating.
+
+As of Marauder 1.5.0 FZEEFlasher has added the capability to flash the CYD 2432S028 (koko build.)
+However, this only works with the Micro-USB version of the CYD 2432S028. The one that has both Micro-USB and USB-C ports will have the display that is rotated as the display driver is incorrect for that model.
+
+![cyd no](https://github.com/user-attachments/assets/2e4e6abd-d6b1-40db-b5f0-dc0e0cf19f9c)
+
+If you are trying to flash a different model of CYD head over to:
+(github) https://github.com/Fr4nkFletcher/ESP32-Marauder-Cheap-Yellow-Display
+(web flasher) https://fr4nkfletcher.github.io/Adafruit_WebSerial_ESPTool/
