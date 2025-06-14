@@ -36,4 +36,4 @@ This site is designed to assist you in updating the firmware of your ESP32 Dev B
 
 ⚡ - [Rabbit Labs](https://www.rabbit-labs.com/) - Hopping with excitement to bring you the latest in flipper technology!
 
-⚡ - [Flipper Hub](https://www.flipper-hub.de/) - Your shop for all things flipperlicious!
+⚡ - [The Wired Hatters](https://www.wiredhatters.com/) - Your shop for all things flipperlicious!
